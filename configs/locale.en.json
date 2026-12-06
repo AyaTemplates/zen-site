@@ -1,0 +1,260 @@
+{
+  "phone": "",
+  "address": "",
+  "siteName": "Zen Templates",
+  "siteTagline": "Your Zen WordPress Themes",
+  "siteUrl": "https://zentemplates.com",
+  "logoPath": "/logo.jpg",
+  "promoBanner": {
+    "lines": [
+      "All WordPress Themes are designed and developed by human. HUMAN-BUILT. HUMAN-MADE."
+    ]
+  },
+  "labels": {
+    "phone": "Phone",
+    "address": "Address",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contacts",
+    "followUs": "Follow Us",
+    "searchPlaceholder": "Search themes...",
+    "allCategories": "All Categories",
+    "sortByName": "Sort by Name",
+    "sortByPrice": "Sort by Price",
+    "sortByNewest": "Sort by Newest",
+    "loadingProducts": "Loading themes...",
+    "noProductsFound": "No themes found...",
+    "productDetails": "Theme Details",
+    "products": "Shop",
+    "recentProducts": "Shop",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "livePreview": "Live Preview",
+    "viewProduct": "View Theme",
+    "cartEmpty": "Your cart is empty.",
+    "viewCart": "View Cart",
+    "total": "Total",
+    "quantity": "Quantity",
+    "proceedToCheckout": "Proceed to Checkout",
+    "remove": "Remove",
+    "unitPrice": "Unit Price",
+    "productTotal": "Product Total",
+    "cartTitle": "Your Shopping Cart",
+    "yourCart": "Cart",
+    "price": "Price",
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "noShippingSelected": "Not selected",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "country": "Country",
+    "state": "State",
+    "city": "City",
+    "address1": "Address Line 1",
+    "address2": "Address Line 2",
+    "postalCode": "Postal Code",
+    "shippingInformation": "Shipping Information",
+    "billingInformation": "Billing Information",
+    "shippingMethod": "Shipping Method",
+    "paymentMethod": "Payment Method",
+    "placeOrder": "Place Order",
+    "placingOrder": "Placing Order...",
+    "checkoutValidationError": "Please complete all required fields.",
+    "orderPlacedSuccess": "Your order has been placed successfully!",
+    "orderFailed": "Failed to place order. Please try again.",
+    "sameAsShipping": "Same as Shipping",
+    "orderConfirmationTitle": "Your Zen Templates Order Confirmation",
+    "orderConfirmationMessage": "Your order was placed successfully. Thank you for your purchase!",
+    "orderDetails": "Order Details",
+    "orderId": "Order ID",
+    "orderDate": "Order Date",
+    "completeBeforePayment": "Please complete all billing fields before selecting a payment method.",
+    "payNow": "Pay Now"
+  },
+  "menu": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/",
+      "children": [
+        {
+          "label": "Blog",
+          "href": "/blog/"
+        },
+        {
+          "label": "Zen Articles",
+          "href": "/zen-articles/"
+        },
+        {
+          "label": "Free E-book: The Art of Slow Living",
+          "href": "/free-e-book-the-art-of-slow-living-a-guide-to-embracing-a-zen-inspired-vegan-lifestyle/"
+        }
+      ]
+    },
+    {
+      "label": "Documentation",
+      "href": "/documentation",
+      "children": [
+        {
+          "label": "Theme Installation",
+          "href": "/documentation/theme-installation"
+        },
+        {
+          "label": "One Click Demo Import",
+          "href": "/documentation/one-click-demo-import"
+        },
+        {
+          "label": "Clients, Testimonials, Projects",
+          "href": "/documentation/clients-testimonials-projects"
+        },
+        {
+          "label": "Header Logo",
+          "href": "/documentation/header-logo"
+        },
+        {
+          "label": "Homepage",
+          "href": "/documentation/homepage"
+        },
+        {
+          "label": "Contact Form Template",
+          "href": "/documentation/contact-form-template"
+        },
+        {
+          "label": "Customize Theme Colors",
+          "href": "/documentation/customize-theme-colors"
+        },
+        {
+          "label": "Animation Effect Customization",
+          "href": "/documentation/animation-effect-customization"
+        },
+        {
+          "label": "Menus",
+          "href": "/documentation/menus"
+        },
+        {
+          "label": "Theme Options Overview",
+          "href": "/documentation/theme-options-overview"
+        },
+        {
+          "label": "Translate a Theme",
+          "href": "/documentation/translate-a-theme"
+        },
+        {
+          "label": "Update to Latest Theme Version",
+          "href": "/documentation/update-to-latest-theme-version"
+        }
+      ]
+    },
+    {
+      "label": "Shop",
+      "href": "/products"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Contacts",
+      "href": "/contact"
+    }
+  ],
+  "footerLinks": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Shop",
+      "href": "/products/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "label": "Documentation",
+      "href": "/documentation/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Contacts",
+      "href": "/contact/"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
+    },
+    {
+      "label": "Refund and Returns Policy",
+      "href": "/refund_returns/"
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": "facebook",
+      "icon": "SiFacebook",
+      "url": "https://www.facebook.com/zen.templates/"
+    },
+    {
+      "id": "instagram",
+      "icon": "SiInstagram",
+      "url": "https://www.instagram.com/zen.templates/"
+    },
+    {
+      "id": "pinterest",
+      "icon": "SiPinterest",
+      "url": "https://www.pinterest.com/zentemplates/"
+    }
+  ],
+  "homepage": {
+    "banner": {
+      "title": "Zen Templates",
+      "subtitle": "Your Zen WordPress Themes",
+      "buttonText": "Browse Themes",
+      "imagePath": "/homepage-banner.jpg",
+      "ctaLink": "/products"
+    },
+    "brandStory": {
+      "title": "About Zen Templates",
+      "description": "Beautifully designed WordPress templates, aiming simplicity, balance, and harmony.",
+      "buttonText": "Read More",
+      "ctaLink": "/about"
+    },
+    "testimonialsTitle": "What Our Customers Say",
+    "testimonials": [],
+    "newsletter": {
+      "title": "Newsletter Subscription",
+      "description": "Subscribe to receive news about new Zen WordPress themes, updates and special offers.",
+      "placeholder": "Enter your email",
+      "buttonText": "Subscribe"
+    },
+    "brandsTitle": "",
+    "brands": []
+  },
+  "about": {
+    "title": "About",
+    "imagePath": "/human-made.jpg",
+    "imageAlt": "Human-Made WordPress Themes",
+    "content": "Welcome to our Zen-inspired shop!\n\nWe hope you'll find your website upgrade with our WordPress Templates. Here you can discover a collection of beautifully designed WordPress templates, aiming simplicity, balance, and harmony effect.\n\nOur Zen-inspired themes are perfect in order to be with minimalistic, elegant web presence, whether you're building a blog, portfolio, or online store.\n\nWhy choose our templates? Our WordPress Themes are with reflection of the peace and clarity of Zen philosophy. They are fully customizable, responsive & fast across all devices, user-friendly, with intuitive design, with easy-to-follow setup instructions, with theme support.\n\nBrowse our selection of WordPress templates today!"
+  },
+  "contactForm": {
+    "title": "Contacts",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "messageLabel": "Message",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Your Message",
+    "buttonText": "Send Message",
+    "successMessage": "Your message has been sent successfully!",
+    "errorMessage": "Failed to send message. Please try again later.",
+    "captchaError": "reCAPTCHA is not yet available."
+  },
+  "copyright": "Copyright © 2017 - 2026 ZenTemplates.com."
+}
