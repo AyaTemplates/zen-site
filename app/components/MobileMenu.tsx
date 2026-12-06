@@ -15,6 +15,8 @@ interface MobileMenuProps {
 const MobileMenu = ({ menuItems }: MobileMenuProps) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [openSubmenu, setOpenSubmenu] = useState<string | null>(null);
+  // Desktop: after a click, keep that dropdown hidden until the mouse leaves the menu item
+  const [suppressed, setSuppressed] = useState<string | null>(null);
 
   const pathname = usePathname();
   const isCartOrCheckoutPage = pathname === "/cart" || pathname === "/checkout";
@@ -22,6 +24,13 @@ const MobileMenu = ({ menuItems }: MobileMenuProps) => {
   const close = () => {
     setIsMenuOpen(false);
     setOpenSubmenu(null);
+  };
+
+  const handleNavigate = (label: string) => {
+    close();
+    setSuppressed(label);
+    // Drop focus so :focus-within does not keep the dropdown open on the new page
+    if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
   };
 
   return (
@@ -55,12 +64,18 @@ const MobileMenu = ({ menuItems }: MobileMenuProps) => {
             const hasChildren = item.children && item.children.length > 0;
             const isOpen = openSubmenu === item.label;
             return (
-              <li key={item.label} className="zen-menu-item relative border-b border-[#eee] md:border-0">
+              <li
+                key={item.label}
+                className={`zen-menu-item relative border-b border-[#eee] md:border-0 ${
+                  suppressed === item.label ? "is-suppressed" : ""
+                }`}
+                onMouseLeave={() => suppressed === item.label && setSuppressed(null)}
+              >
                 <div className="flex items-center justify-between">
                   <Link
                     href={item.href}
                     className="block px-4 py-3 md:py-2 text-[16px] text-[#303030] hover:text-[#82b440] transition-colors"
-                    onClick={close}
+                    onClick={() => handleNavigate(item.label)}
                   >
                     {item.label}
                     {hasChildren && <ChevronDown size={12} className="hidden md:inline ml-1 -mt-0.5" />}
@@ -85,7 +100,7 @@ const MobileMenu = ({ menuItems }: MobileMenuProps) => {
                         <Link
                           href={child.href}
                           className="block pl-8 md:pl-4 pr-4 py-2 text-[15px] text-[#303030] hover:text-[#82b440] hover:bg-white transition-colors"
-                          onClick={close}
+                          onClick={() => handleNavigate(item.label)}
                         >
                           {child.label}
                         </Link>
