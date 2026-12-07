@@ -44,8 +44,8 @@ const nextConfig: NextConfig = {
       })),
       // Products that were not migrated
       { source: "/product/zeninteriorpro", destination: "/products/", permanent: true },
-      { source: "/product/all-premium-wordpress-theme", destination: "/products/", permanent: true },
-      { source: "/all-premium-wordpress-themes-bundle", destination: "/products/", permanent: true },
+      // Old "Special Offer" bundle landing page -> bundle product
+      { source: "/all-premium-wordpress-themes-bundle", destination: "/product/all-premium-wordpress-theme/", permanent: true },
       { source: "/pricing", destination: "/products/", permanent: true },
       // WooCommerce archive pages
       { source: "/shop", destination: "/products/", permanent: true },
